@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Oferta de Empleo</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- MENU -->
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="OfertadeEmpleo.html">Oferta de Empleo</a>
+    </nav>
+
+    <!-- TITULO -->
+    <header>
+        <h1>Oferta de Empleo</h1>
+    </header>
+
+    <!-- DATOS -->
+    <section>
+
+        <h2>Mis Datos</h2>
+
+        <p>
+            <strong>Correo:</strong>
+
+            <a href="mailto:darienerazo4@gmail.com">
+                darienerazo4@gmail.com
+            </a>
+        </p>
+
+    </section>
+
+    <!-- FORMULARIO -->
+    <section>
+
+        <h2>Envíame una propuesta de trabajo o proyecto</h2>
+
+        <form action="https://formspree.io/f/xrevgzne" method="POST">
+
+            <!-- NOMBRE -->
+            <label>Nombre:</label>
+
+            <input type="text" name="nombre" required>
+
+            <!-- EMAIL -->
+            <label>Correo Electrónico:</label>
+
+            <input type="email" name="email" required>
+
+            <!-- PROPUESTA -->
+            <label>Tipo de propuesta:</label>
+
+            <input type="text"
+                   name="propuesta"
+                   placeholder="Ej: Trabajo, proyecto..."
+                   required>
+
+            <!-- CHECKBOX -->
+            <h3>Modalidad laboral</h3>
+
+            <div class="opciones">
+                <input type="checkbox" name="modalidad" value="Híbrido">
+                <label>Híbrido</label>
+            </div>
+
+            <div class="opciones">
+                <input type="checkbox" name="modalidad" value="Remoto">
+                <label>Remoto</label>
+            </div>
+
+            <div class="opciones">
+                <input type="checkbox" name="modalidad" value="Presencial">
+                <label>Presencial</label>
+            </div>
+
+            <!-- RADIO -->
+            <h3>Rango Salarial</h3>
+
+            <div class="opciones">
+                <input type="radio" name="salario" value="1-2 millones" required>
+                <label>1 - 2 millones</label>
+            </div>
+
+            <div class="opciones">
+                <input type="radio" name="salario" value="2-4 millones">
+                <label>2 - 4 millones</label>
+            </div>
+
+            <div class="opciones">
+                <input type="radio" name="salario" value="4+ millones">
+                <label>4+ millones</label>
+            </div>
+
+            <!-- RADIO -->
+            <h3>¿Documentos apostillados?</h3>
+
+            <div class="opciones">
+                <input type="radio" name="apostillados" value="Sí" required>
+                <label>Sí</label>
+            </div>
+
+            <div class="opciones">
+                <input type="radio" name="apostillados" value="No">
+                <label>No</label>
+            </div>
+
+            <!-- MENSAJE -->
+            <label>Mensaje:</label>
+
+            <textarea name="mensaje" rows="5" required></textarea>
+
+            <!-- BOTON -->
+            <button type="submit">
+                Enviar Oferta
+            </button>
+
+        </form>
+
+    </section>
+
+</div>
+
+</body>
+</html>

@@ -1,0 +1,157 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #dcdcdc;
+    margin: 0;
+}
+
+/* CONTENEDOR */
+.container {
+    max-width: 900px;
+    margin: 40px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.2);
+}
+
+/* MENU */
+nav {
+    background-color: #0a1f44;
+    padding: 15px;
+    text-align: center;
+    border-radius: 10px;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #00bfff;
+}
+
+/* ENCABEZADO */
+header {
+    text-align: center;
+    margin-top: 20px;
+}
+
+img {
+    width: 180px;
+    border-radius: 10px;
+    margin-top: 15px;
+}
+
+/* TITULOS */
+h1 {
+    color: #0a1f44;
+}
+
+h2 {
+    color: #0a1f44;
+    border-bottom: 2px solid #0a1f44;
+    padding-bottom: 5px;
+}
+
+/* PARRAFOS */
+p {
+    background-color: #0a1f44;
+    color: white;
+    padding: 15px;
+    border-radius: 10px;
+    line-height: 1.6;
+}
+
+/* LINKS */
+a {
+    color: #00bfff;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* LISTAS */
+ul {
+    background: #eeeeee;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+/* FORMULARIO */
+form {
+    background: #eeeeee;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+/* LABELS */
+label {
+    font-weight: bold;
+    color: #0a1f44;
+}
+
+/* INPUTS */
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+}
+
+/* CHECKBOX Y RADIO */
+.opciones {
+    margin-bottom: 10px;
+}
+
+.opciones label {
+    font-weight: normal;
+}
+
+/* BOTON */
+button {
+    background-color: #0a1f44;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    width: 100%;
+}
+
+button:hover {
+    background-color: #163a70;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+    .container {
+        width: 95%;
+        padding: 15px;
+    }
+
+    nav a {
+        display: block;
+        margin: 10px 0;
+    }
+
+    img {
+        width: 100%;
+        height: auto;
+    }
+}
